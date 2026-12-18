@@ -1,10 +1,10 @@
 # Hotel Booking Cancellation Prediction
 
-**Faria Kamal** · Student ID 26172108 · CMP6221 — Computing for AI
+**Faria Kamal** · CMP6221 — Computing for AI
 
 A coursework project asking a practical question: **can booking details available at reservation time help a hotel anticipate cancellations?** It compares four classifiers with a majority-class baseline, then uses K-Means to look for groups of similar bookings. Limits are reported as carefully as the scores.
 
-Portfolio case study: <https://Faria-Kamal.github.io/hotel-booking-cancellation.html>  
+Portfolio case study: [Hotel booking cancellation](CASE_STUDY.md)
 
 
 ---
@@ -23,8 +23,7 @@ All files are at the repository root:
 | `cluster_cancellation_rates.csv` | Cancellation count and rate for each group. |
 | `confusion_matrix.png` | Final test confusion matrix. |
 | `correlation.png` | Correlation heatmap used during exploration. |
-| `Outlines-2026.ppt` | Presentation outline used for the module submission. |
-| `FariaKamal_26172108.pdf` | Project report submitted for the module. |
+| `CASE_STUDY.md` | Short portfolio walkthrough with results and trade-offs. |
 | `requirements.txt` | Python dependencies for running the notebook locally. |
 
 The notebook looks for `hotel_bookings.csv` in the notebook folder or in `data/`, and asks for an upload when run in Google Colab.
